@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-fury-maintenance
-description: Maintain SigmaOS-bsd-fury (system): SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant
+description: "Maintain SigmaOS-bsd-fury (system): SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant"
 ---
 
 # SigmaOS-bsd-fury Maintenance & Parity Skill
