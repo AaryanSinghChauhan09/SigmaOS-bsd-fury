@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bsd-fury` code, tests, manifests, or 
 |-------|-------|
 | **Name** | `SigmaOS-bsd-fury` |
 | **Kebab** | `bsd-fury` |
-| **Description** | SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant |
+| **Description** | BSD Fury - Realtime scheduling and high-performance BSD variant |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

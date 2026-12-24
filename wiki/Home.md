@@ -1,10 +1,10 @@
 # SigmaOS-bsd-fury
 
-SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant
+BSD Fury - Realtime scheduling and high-performance BSD variant
 
 ## Overview
 
-`SigmaOS-bsd-fury` — SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant. It follows the fleet-wide
+`SigmaOS-bsd-fury` — BSD Fury - Realtime scheduling and high-performance BSD variant. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

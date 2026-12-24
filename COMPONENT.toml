@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-bsd-fury"
-description = "SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant"
+description = "BSD Fury - Realtime scheduling and high-performance BSD variant"
 language = "rust"
 license = "GPL-3.0-or-later"
 version = "0.1.0"

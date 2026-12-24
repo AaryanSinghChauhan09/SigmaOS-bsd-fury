@@ -1,6 +1,6 @@
 # SigmaOS-bsd-fury Component Wiki
 
-SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant
+BSD Fury - Realtime scheduling and high-performance BSD variant
 
 ## Component contract
 

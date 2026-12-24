@@ -1,6 +1,6 @@
 # SigmaOS-bsd-fury
 
-- **Description:** SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant
+- **Description:** BSD Fury - Realtime scheduling and high-performance BSD variant
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 1 source file(s), ~128 non-empty LOC
 - **Tests:** inline/unit tests detected
